@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  mapper:
+    build: .
+    environment:
+      - OLLAMA_URL=${OLLAMA_URL:-http://localhost:11434}
+    volumes:
+      - .:/app
